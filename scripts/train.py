@@ -18,10 +18,14 @@
 
 # import pytorch modules
 #
+import matplotlib
+matplotlib.use("Agg") 
 import torch
 import torch.nn as nn
 from torch.optim import Adam
 from tqdm import tqdm
+import wandb
+
 
 # visualize:
 from tensorboardX import SummaryWriter
@@ -48,7 +52,7 @@ import os
 #
 model_dir = './model/model.pth'  # the path of model storage 
 NUM_ARGS = 3
-NUM_EPOCHS = 50 #100
+NUM_EPOCHS = 100
 BATCH_SIZE = 128 #512 #64
 LEARNING_RATE = "lr"
 BETAS = "betas"
@@ -341,6 +345,18 @@ def main(argv):
     pTrain = argv[1]
     pDev = argv[2]
 
+    wandb.init(
+        project="predOcc",
+        name=f"run_{os.path.basename(mdl_path)}",
+        config={
+            "epochs": NUM_EPOCHS,
+            "batch_size": BATCH_SIZE,
+            "latent_dim": NUM_LATENT_DIM,
+            "beta": BETA,
+            "resolution": RESOLUTION,
+        }
+    )
+
     # get the output directory name:
     odir = os.path.dirname(mdl_path)
 
@@ -420,7 +436,15 @@ def main(argv):
         valid_epoch_loss, valid_kl_epoch_loss, valid_ce_epoch_loss = validate(
             model, dev_dataloader, dev_dataset, device, criterion
         )
-        
+        wandb.log({
+            "train/loss": train_epoch_loss,
+            "train/kl_loss": train_kl_epoch_loss,
+            "train/ce_loss": train_ce_epoch_loss,
+            "val/loss": valid_epoch_loss,
+            "val/kl_loss": valid_kl_epoch_loss,
+            "val/ce_loss": valid_ce_epoch_loss,
+            "lr": optimizer.param_groups[0]["lr"],
+        }, step=epoch)        
         # log the epoch loss
         writer.add_scalar('training loss',
                         train_epoch_loss,
@@ -461,6 +485,8 @@ def main(argv):
     else:
         state = {'model':model.state_dict(), 'optimizer':optimizer.state_dict(), 'epoch':epoch_num}
     torch.save(state, mdl_path)
+
+    wandb.finish()
 
     # exit gracefully
     #
