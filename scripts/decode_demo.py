@@ -29,6 +29,8 @@ from PIL import Image
 # visualize:
 from tensorboardX import SummaryWriter
 from skimage.metrics import structural_similarity as ssim
+from skimage.metrics import peak_signal_noise_ratio as psnr
+from skimage.metrics import normalized_mutual_information as nmi
 #from torch.utils.tensorboard import SummaryWriter
 import matplotlib.pyplot as plt
 import numpy as np
@@ -64,7 +66,7 @@ NUM_ARGS = 3
 IMG_SIZE = 64
 SPACE = " "        
 log_dir = '../model/model.pth'   
-IOU_THRESHOLDS = (0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9)
+IOU_THRESHOLDS = (0.1, 0.2, 0.3, 0.4, 0.5)
 
 # Constants
 NUM_CLASSES = 1
@@ -81,6 +83,8 @@ MAP_Y_LIMIT = [-3.2, 3.2]   # Map limits on the y-axis
 RESOLUTION = 0.1        # Grid resolution in [m]'
 TRESHOLD_P_OCC = 0.8    # Occupancy threshold
 all_ssim_rows = []
+all_psnr_rows = []
+all_nmi_rows = []
 # for reproducibility, we seed the rng
 #
 set_seed(SEED1)        
@@ -144,6 +148,20 @@ def save_ssim_table(all_ssim_rows, output_dir):
         pd.DataFrame(all_ssim_rows).to_csv(csv_path, index=False)
         print(f"Saved: {csv_path}")
 
+def save_psnr_table(all_psnr_rows, output_dir):
+    """Save PSNR metrics to CSV file."""
+    if all_psnr_rows:
+        csv_path = os.path.join(output_dir, "eval_table_psnr.csv")
+        pd.DataFrame(all_psnr_rows).to_csv(csv_path, index=False)
+        print(f"Saved: {csv_path}")
+
+def save_nmi_table(all_nmi_rows, output_dir):
+    """Save NMI metrics to CSV file."""
+    if all_nmi_rows:
+        csv_path = os.path.join(output_dir, "eval_table_nmi.csv")
+        pd.DataFrame(all_nmi_rows).to_csv(csv_path, index=False)
+        print(f"Saved: {csv_path}")
+
 
 def compute_iou(pred, gt, occ_thr=0.3):
     pred_occ = (pred > occ_thr)
@@ -175,6 +193,44 @@ def compute_ssim_metric(pred, gt):
     
     return float(score)
 
+
+def compute_psnr_metric(pred, gt):
+    """Compute PSNR between prediction and ground truth.
+    
+    Args:
+        pred: prediction tensor (C, H, W)
+        gt: ground truth tensor (C, H, W)
+    
+    Returns:
+        psnr score (float)
+    """
+    pred_np = pred.detach().cpu().numpy().astype(np.float32)
+    gt_np = gt.detach().cpu().numpy().astype(np.float32)
+    
+    # Compute PSNR (data_range should be 1.0 for normalized values)
+    score = psnr(gt_np, pred_np, data_range=1.0)
+    
+    return float(score)
+
+
+def compute_nmi_metric(pred, gt):
+    """Compute NMI between prediction and ground truth.
+    
+    Args:
+        pred: prediction tensor (C, H, W)
+        gt: ground truth tensor (C, H, W)
+    
+    Returns:
+        nmi score (float)
+    """
+    pred_np = pred.detach().cpu().numpy().astype(np.float32)
+    gt_np = gt.detach().cpu().numpy().astype(np.float32)
+    
+    # Compute NMI
+    score = nmi(gt_np, pred_np)
+    
+    return float(score)
+
 def main(argv):
     # ensure we have the correct number of arguments:
     if(len(argv) != NUM_ARGS):
@@ -199,7 +255,7 @@ def main(argv):
                                                    shuffle=False, drop_last=True) #, pin_memory=True)
 
     # instantiate a model:
-    model = RVAEP(input_channels=NUM_INPUT_CHANNELS,
+    model = so_scope(input_channels=NUM_INPUT_CHANNELS,
                       latent_dim=NUM_LATENT_DIM,
                       output_channels=NUM_OUTPUT_CHANNELS)
     # moves the model to device (cpu in our case so no change):
@@ -221,7 +277,7 @@ def main(argv):
     # for each batch in increments of batch size:
     counter = 0
     all_rows_by_thr = {occ_thr: [] for occ_thr in IOU_THRESHOLDS}
-    csv_path = os.path.join("output", "sogmp++", "eval_table.csv")
+    csv_path = os.path.join("output", "so_scope", "eval_table.csv")
     # get the number of batches (ceiling of train_data/batch_size):
     num_batches = int(len(eval_dataset)/eval_dataloader.batch_size)
     with torch.no_grad():
@@ -295,7 +351,7 @@ def main(argv):
                 input_binary_maps = input_gridMap.discretize(distances_x, distances_y)
                 # local occupancy map update:
                 input_gridMap.update(x_odom, y_odom, distances_x, distances_y, P_free, P_occ)
-                input_occ_grid_map = input_gridMap.to_prob_occ_map(TRESHOLD_P_OCC)
+                # input_occ_grid_map = input_gridMap.to_prob_occ_map(TRESHOLD_P_OCC)
 
                 # binary occupancy maps:
                 input_binary_maps = input_binary_maps.unsqueeze(2)
@@ -303,10 +359,10 @@ def main(argv):
                 # feed the batch to the network:
                 num_samples = 1
                 inputs_samples = input_binary_maps.repeat(num_samples,1,1,1,1)
-                inputs_occ_map_samples = input_occ_grid_map.repeat(num_samples,1,1,1,1)
+                # inputs_occ_map_samples = input_occ_grid_map.repeat(num_samples,1,1,1,1)
 
                 for t in range(T):  
-                    prediction, kl_loss = model(inputs_samples, inputs_occ_map_samples)
+                    prediction = model(inputs_samples)
                     prediction = prediction.reshape(-1,1,1,IMG_SIZE,IMG_SIZE)
                     inputs_samples = torch.cat([inputs_samples[:,1:], prediction], dim=1)
 
@@ -330,7 +386,26 @@ def main(argv):
                 ssim_value = compute_ssim_metric(pred_map, gt_map)
                 ssim_row[f"n={n+1}"] = ssim_value
             all_ssim_rows.append(ssim_row)
-            
+
+            psnr_row = {
+                "i": int(i),
+            }
+            for n in range(SEQ_LEN):
+                gt_map = mask_binary_maps[0, n]
+                pred_map = prediction_maps[n]
+                psnr_value = compute_psnr_metric(pred_map, gt_map)
+                psnr_row[f"n={n+1}"] = psnr_value
+            all_psnr_rows.append(psnr_row)
+
+            nmi_row = {
+                "i": int(i),
+            }
+            for n in range(SEQ_LEN):
+                gt_map = mask_binary_maps[0, n]
+                pred_map = prediction_maps[n]
+                nmi_value = compute_nmi_metric(pred_map, gt_map)
+                nmi_row[f"n={n+1}"] = nmi_value
+            all_nmi_rows.append(nmi_row)
 
             for occ_thr in IOU_THRESHOLDS:
                 row = {
@@ -347,49 +422,54 @@ def main(argv):
 
             if (i + 1) % 100 == 0:
                 save_iou_tables(all_rows_by_thr, output_dir)
-                #save_ssim_table(all_ssim_rows, output_dir)
+                save_ssim_table(all_ssim_rows, output_dir)
+                save_psnr_table(all_psnr_rows, output_dir)
+                save_nmi_table(all_nmi_rows, output_dir)
+    
 
-            # display input occupancy map:
-            # fig = plt.figure(figsize=(8, 1))
-            # for m in range(SEQ_LEN):   
-            #     # display the mask of occupancy grids:
-            #     a = fig.add_subplot(1,10,m+1)
-            #     mask = mask_binary_maps[0, m]
-            #     input_grid = make_grid(mask.detach().cpu())
-            #     input_image = input_grid.permute(1, 2, 0)
-            #     plt.imshow(input_image)
-            #     plt.xticks([])
-            #     plt.yticks([])
-            #     fontsize = 8
-            #     input_title = "n=" + str(m+1)
-            #     a.set_title(input_title, fontdict={'fontsize': fontsize})
-            # input_img_name = os.path.join(output_dir, "mask" + str(i) + ".jpg")
-            # plt.savefig(input_img_name)
-            # plt.close(fig)
+            #display input occupancy map:
+            fig = plt.figure(figsize=(8, 1))
+            for m in range(SEQ_LEN):   
+                # display the mask of occupancy grids:
+                a = fig.add_subplot(1,10,m+1)
+                mask = mask_binary_maps[0, m]
+                input_grid = make_grid(mask.detach().cpu())
+                input_image = input_grid.permute(1, 2, 0)
+                plt.imshow(input_image)
+                plt.xticks([])
+                plt.yticks([])
+                fontsize = 8
+                input_title = "n=" + str(m+1)
+                a.set_title(input_title, fontdict={'fontsize': fontsize})
+            input_img_name = os.path.join(output_dir, "mask" + str(i) + ".jpg")
+            plt.savefig(input_img_name)
+            plt.close(fig)
 
-            # fig = plt.figure(figsize=(8, 1))
-            # for m in range(SEQ_LEN):   
-            #     # display the mask of occupancy grids:
-            #     a = fig.add_subplot(1,10,m+1)
-            #     pred = prediction_maps[m]
-            #     input_grid = make_grid(pred.detach().cpu())
-            #     input_image = input_grid.permute(1, 2, 0)
-            #     plt.imshow(input_image)
-            #     plt.xticks([])
-            #     plt.yticks([])
-            #     input_title = "n=" + str(m+1)
-            #     a.set_title(input_title, fontdict={'fontsize': fontsize})
-            # input_img_name = os.path.join(output_dir, "pred" + str(i) + ".jpg")
-            # plt.savefig(input_img_name)
-            # plt.close(fig)
+            fig = plt.figure(figsize=(8, 1))
+            for m in range(SEQ_LEN):   
+                # display the mask of occupancy grids:
+                a = fig.add_subplot(1,10,m+1)
+                pred = prediction_maps[m]
+                input_grid = make_grid(pred.detach().cpu())
+                input_image = input_grid.permute(1, 2, 0)
+                plt.imshow(input_image)
+                plt.xticks([])
+                plt.yticks([])
+                input_title = "n=" + str(m+1)
+                a.set_title(input_title, fontdict={'fontsize': fontsize})
+            input_img_name = os.path.join(output_dir, "pred" + str(i) + ".jpg")
+            plt.savefig(input_img_name)
+            plt.close(fig)
 
-            # overlay_gif_name = os.path.join(output_dir, "pred_gif" + str(i) + ".gif")
-            # save_prediction_overlay_gif(prediction_maps, mask_binary_maps[0], overlay_gif_name)
+            overlay_gif_name = os.path.join(output_dir, "pred_gif" + str(i) + ".gif")
+            save_prediction_overlay_gif(prediction_maps, mask_binary_maps[0], overlay_gif_name)
 
             print(i)
         
     save_iou_tables(all_rows_by_thr, output_dir)
-    #save_ssim_table(all_ssim_rows, output_dir)
+    save_ssim_table(all_ssim_rows, output_dir)
+    save_psnr_table(all_psnr_rows, output_dir)
+    save_nmi_table(all_nmi_rows, output_dir)
 
     # exit gracefully
     #

@@ -403,8 +403,64 @@ class RVAEP(nn.Module):
 
         return prediction, kl_loss
 
+# knowledge distillation model:
+class so_scope(nn.Module):
+    def __init__(self, input_channels, latent_dim, output_channels):
+        super(so_scope, self).__init__()
+        # parameters:
+        self.input_channels = input_channels
+        self.latent_dim = latent_dim
+        self.output_channels = output_channels
+
+        # Constants
+        num_hiddens = 128 
+        num_residual_hiddens = 64 
+        num_residual_layers = 2
+        embedding_dim = 2 
+    
+        # prediction encoder:
+        self._convlstm = ConvLSTMCell(input_dim=self.input_channels,
+                                    hidden_dim=num_hiddens//4,
+                                    kernel_size=(3, 3),
+                                    bias=True)
+
+        self._pred_conv = nn.Sequential(nn.Conv2d(in_channels=num_hiddens//4, 
+                                        out_channels=1,
+                                        kernel_size=1, 
+                                        stride=1), 
+                                        nn.Sigmoid()
+                                        )
+
+        self._encoder = VAE_Encoder(num_hiddens//4)
+
+        
+    def forward(self, x):
+        """
+        Forward pass `input_img` through the network
+        """
+        # reconstruction: 
+        # encode:
+        # input reshape:
+        x = x.reshape(-1, SEQ_LEN, 1, IMG_SIZE, IMG_SIZE)
+        # find size of different input dimensions
+        b, seq_len, c, h, w = x.size()
+        
+        # encode: 
+        # initialize hidden states
+        h_enc, enc_state = self._convlstm.init_hidden(batch_size=b, image_size=(h, w))
+        for t in range(seq_len): 
+            x_in = x[:,t]
+            h_enc, enc_state = self._convlstm(input_tensor=x_in,
+                                              cur_state=[h_enc, enc_state])
+
+        enc_in = h_enc
+        # CNN for prediction:
+        rnn_prediction = self._pred_conv(enc_in)
+
+        return rnn_prediction
+        
+
 #
 # end of class
 
-#
 # end of file
