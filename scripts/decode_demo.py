@@ -61,7 +61,7 @@ from local_occ_grid_map import LocalMap
 
 # general global values
 #
-NUM_ARGS = 2
+NUM_ARGS = 3
 IMG_SIZE = 64
 SPACE = " "        
 log_dir = '../model/model.pth'   
@@ -256,7 +256,7 @@ def main(argv):
                                                    shuffle=False, drop_last=True) #, pin_memory=True)
 
     # instantiate a model:
-    model = RVAEP(input_channels=NUM_INPUT_CHANNELS,
+    model = VAEP(input_channels=NUM_INPUT_CHANNELS,
                       latent_dim=NUM_LATENT_DIM,
                       output_channels=NUM_OUTPUT_CHANNELS)
     # moves the model to device (cpu in our case so no change):
