@@ -29,6 +29,8 @@ from PIL import Image
 # visualize:
 from tensorboardX import SummaryWriter
 from skimage.metrics import structural_similarity as ssim
+from skimage.metrics import peak_signal_noise_ratio as psnr
+from skimage.metrics import normalized_mutual_information as nmi
 #from torch.utils.tensorboard import SummaryWriter
 import matplotlib.pyplot as plt
 import numpy as np
@@ -81,6 +83,8 @@ MAP_Y_LIMIT = [-3.2, 3.2]   # Map limits on the y-axis
 RESOLUTION = 0.1        # Grid resolution in [m]'
 TRESHOLD_P_OCC = 0.8    # Occupancy threshold
 all_ssim_rows = []
+all_psnr_rows = []
+all_nmi_rows = []
 # for reproducibility, we seed the rng
 #
 set_seed(SEED1)        
@@ -144,6 +148,21 @@ def save_ssim_table(all_ssim_rows, output_dir):
         pd.DataFrame(all_ssim_rows).to_csv(csv_path, index=False)
         print(f"Saved: {csv_path}")
 
+def save_psnr_table(all_psnr_rows, output_dir):
+    """Save PSNR metrics to CSV file."""
+    if all_psnr_rows:
+        csv_path = os.path.join(output_dir, "eval_table_psnr.csv")
+        pd.DataFrame(all_psnr_rows).to_csv(csv_path, index=False)
+        print(f"Saved: {csv_path}")
+
+def save_nmi_table(all_nmi_rows, output_dir):
+    """Save NMI metrics to CSV file."""
+    if all_nmi_rows:
+        csv_path = os.path.join(output_dir, "eval_table_nmi.csv")
+        pd.DataFrame(all_nmi_rows).to_csv(csv_path, index=False)
+        print(f"Saved: {csv_path}")
+
+
 
 def compute_iou(pred, gt, occ_thr=0.3):
     pred_occ = (pred > occ_thr)
@@ -174,6 +193,44 @@ def compute_ssim_metric(pred, gt):
     score = ssim(pred_np, gt_np, data_range=1.0, channel_axis=0)
     
     return float(score)
+
+def compute_psnr_metric(pred, gt):
+    """Compute PSNR between prediction and ground truth.
+    
+    Args:
+        pred: prediction tensor (C, H, W)
+        gt: ground truth tensor (C, H, W)
+    
+    Returns:
+        psnr score (float)
+    """
+    pred_np = pred.detach().cpu().numpy().astype(np.float32)
+    gt_np = gt.detach().cpu().numpy().astype(np.float32)
+    
+    # Compute PSNR (data_range should be 1.0 for normalized values)
+    score = psnr(gt_np, pred_np, data_range=1.0)
+    
+    return float(score)
+
+
+def compute_nmi_metric(pred, gt):
+    """Compute NMI between prediction and ground truth.
+    
+    Args:
+        pred: prediction tensor (C, H, W)
+        gt: ground truth tensor (C, H, W)
+    
+    Returns:
+        nmi score (float)
+    """
+    pred_np = pred.detach().cpu().numpy().astype(np.float32)
+    gt_np = gt.detach().cpu().numpy().astype(np.float32)
+    
+    # Compute NMI
+    score = nmi(gt_np, pred_np)
+    
+    return float(score)
+
 
 def main(argv):
     # ensure we have the correct number of arguments:
@@ -331,6 +388,25 @@ def main(argv):
                 ssim_row[f"n={n+1}"] = ssim_value
             all_ssim_rows.append(ssim_row)
             
+            psnr_row = {
+                "i": int(i),
+            }
+            for n in range(SEQ_LEN):
+                gt_map = mask_binary_maps[0, n]
+                pred_map = prediction_maps[n]
+                psnr_value = compute_psnr_metric(pred_map, gt_map)
+                psnr_row[f"n={n+1}"] = psnr_value
+            all_psnr_rows.append(psnr_row)
+
+            nmi_row = {
+                "i": int(i),
+            }
+            for n in range(SEQ_LEN):
+                gt_map = mask_binary_maps[0, n]
+                pred_map = prediction_maps[n]
+                nmi_value = compute_nmi_metric(pred_map, gt_map)
+                nmi_row[f"n={n+1}"] = nmi_value
+            all_nmi_rows.append(nmi_row)
 
             for occ_thr in IOU_THRESHOLDS:
                 row = {
@@ -346,8 +422,11 @@ def main(argv):
                 all_rows_by_thr[occ_thr].append(row)
 
             if (i + 1) % 100 == 0:
-                save_iou_tables(all_rows_by_thr, output_dir)
+                #save_iou_tables(all_rows_by_thr, output_dir)
                 #save_ssim_table(all_ssim_rows, output_dir)
+                save_psnr_table(all_psnr_rows, output_dir)
+                save_nmi_table(all_nmi_rows, output_dir)
+
 
             # display input occupancy map:
             # fig = plt.figure(figsize=(8, 1))
@@ -388,8 +467,10 @@ def main(argv):
 
             print(i)
         
-    save_iou_tables(all_rows_by_thr, output_dir)
-    #save_ssim_table(all_ssim_rows, output_dir)
+    # save_iou_tables(all_rows_by_thr, output_dir)
+    # save_ssim_table(all_ssim_rows, output_dir)
+    save_psnr_table(all_psnr_rows, output_dir)
+    save_nmi_table(all_nmi_rows, output_dir)
 
     # exit gracefully
     #

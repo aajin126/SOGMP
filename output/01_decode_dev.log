@@ -98,15 +98,8 @@ dataset length:  17000
 96
 97
 98
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 99
 100
 101
@@ -207,15 +200,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 196
 197
 198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 199
 200
 201
@@ -316,15 +302,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 296
 297
 298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 299
 300
 301
@@ -425,15 +404,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 396
 397
 398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 399
 400
 401
@@ -534,15 +506,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 496
 497
 498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 499
 500
 501
@@ -643,15 +608,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 596
 597
 598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 599
 600
 601
@@ -752,15 +710,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 696
 697
 698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 699
 700
 701
@@ -861,15 +812,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 796
 797
 798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 799
 800
 801
@@ -970,15 +914,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 896
 897
 898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 899
 900
 901
@@ -1079,15 +1016,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 996
 997
 998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 999
 1000
 1001
@@ -1188,15 +1118,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 1096
 1097
 1098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 1099
 1100
 1101
@@ -1297,15 +1220,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 1196
 1197
 1198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 1199
 1200
 1201
@@ -1406,15 +1322,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 1296
 1297
 1298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 1299
 1300
 1301
@@ -1515,15 +1424,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 1396
 1397
 1398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 1399
 1400
 1401
@@ -1624,15 +1526,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 1496
 1497
 1498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 1499
 1500
 1501
@@ -1733,15 +1628,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 1596
 1597
 1598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 1599
 1600
 1601
@@ -1842,15 +1730,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 1696
 1697
 1698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 1699
 1700
 1701
@@ -1951,15 +1832,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 1796
 1797
 1798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 1799
 1800
 1801
@@ -2060,15 +1934,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 1896
 1897
 1898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 1899
 1900
 1901
@@ -2169,15 +2036,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 1996
 1997
 1998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 1999
 2000
 2001
@@ -2278,15 +2138,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 2096
 2097
 2098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 2099
 2100
 2101
@@ -2387,15 +2240,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 2196
 2197
 2198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 2199
 2200
 2201
@@ -2496,15 +2342,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 2296
 2297
 2298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 2299
 2300
 2301
@@ -2605,15 +2444,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 2396
 2397
 2398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 2399
 2400
 2401
@@ -2714,15 +2546,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 2496
 2497
 2498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 2499
 2500
 2501
@@ -2823,15 +2648,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 2596
 2597
 2598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 2599
 2600
 2601
@@ -2932,15 +2750,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 2696
 2697
 2698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 2699
 2700
 2701
@@ -3041,15 +2852,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 2796
 2797
 2798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 2799
 2800
 2801
@@ -3150,15 +2954,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 2896
 2897
 2898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 2899
 2900
 2901
@@ -3259,15 +3056,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 2996
 2997
 2998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 2999
 3000
 3001
@@ -3368,15 +3158,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 3096
 3097
 3098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 3099
 3100
 3101
@@ -3477,15 +3260,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 3196
 3197
 3198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 3199
 3200
 3201
@@ -3586,15 +3362,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 3296
 3297
 3298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 3299
 3300
 3301
@@ -3695,15 +3464,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 3396
 3397
 3398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 3399
 3400
 3401
@@ -3804,15 +3566,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 3496
 3497
 3498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 3499
 3500
 3501
@@ -3913,15 +3668,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 3596
 3597
 3598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 3599
 3600
 3601
@@ -4022,15 +3770,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 3696
 3697
 3698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 3699
 3700
 3701
@@ -4131,15 +3872,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 3796
 3797
 3798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 3799
 3800
 3801
@@ -4240,15 +3974,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 3896
 3897
 3898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 3899
 3900
 3901
@@ -4349,15 +4076,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 3996
 3997
 3998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 3999
 4000
 4001
@@ -4458,15 +4178,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 4096
 4097
 4098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 4099
 4100
 4101
@@ -4567,15 +4280,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 4196
 4197
 4198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 4199
 4200
 4201
@@ -4676,15 +4382,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 4296
 4297
 4298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 4299
 4300
 4301
@@ -4785,15 +4484,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 4396
 4397
 4398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 4399
 4400
 4401
@@ -4894,15 +4586,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 4496
 4497
 4498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 4499
 4500
 4501
@@ -5003,15 +4688,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 4596
 4597
 4598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 4599
 4600
 4601
@@ -5112,15 +4790,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 4696
 4697
 4698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 4699
 4700
 4701
@@ -5221,15 +4892,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 4796
 4797
 4798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 4799
 4800
 4801
@@ -5330,15 +4994,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 4896
 4897
 4898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 4899
 4900
 4901
@@ -5439,15 +5096,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 4996
 4997
 4998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 4999
 5000
 5001
@@ -5548,15 +5198,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 5096
 5097
 5098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 5099
 5100
 5101
@@ -5657,15 +5300,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 5196
 5197
 5198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 5199
 5200
 5201
@@ -5766,15 +5402,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 5296
 5297
 5298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 5299
 5300
 5301
@@ -5875,15 +5504,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 5396
 5397
 5398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 5399
 5400
 5401
@@ -5984,15 +5606,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 5496
 5497
 5498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 5499
 5500
 5501
@@ -6093,15 +5708,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 5596
 5597
 5598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 5599
 5600
 5601
@@ -6202,15 +5810,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 5696
 5697
 5698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 5699
 5700
 5701
@@ -6311,15 +5912,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 5796
 5797
 5798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 5799
 5800
 5801
@@ -6420,15 +6014,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 5896
 5897
 5898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 5899
 5900
 5901
@@ -6529,15 +6116,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 5996
 5997
 5998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 5999
 6000
 6001
@@ -6638,15 +6218,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 6096
 6097
 6098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 6099
 6100
 6101
@@ -6747,15 +6320,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 6196
 6197
 6198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 6199
 6200
 6201
@@ -6856,15 +6422,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 6296
 6297
 6298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 6299
 6300
 6301
@@ -6965,15 +6524,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 6396
 6397
 6398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 6399
 6400
 6401
@@ -7074,15 +6626,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 6496
 6497
 6498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 6499
 6500
 6501
@@ -7183,15 +6728,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 6596
 6597
 6598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 6599
 6600
 6601
@@ -7292,15 +6830,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 6696
 6697
 6698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 6699
 6700
 6701
@@ -7401,15 +6932,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 6796
 6797
 6798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 6799
 6800
 6801
@@ -7510,15 +7034,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 6896
 6897
 6898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 6899
 6900
 6901
@@ -7619,15 +7136,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 6996
 6997
 6998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 6999
 7000
 7001
@@ -7728,15 +7238,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 7096
 7097
 7098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 7099
 7100
 7101
@@ -7837,15 +7340,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 7196
 7197
 7198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 7199
 7200
 7201
@@ -7946,15 +7442,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 7296
 7297
 7298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 7299
 7300
 7301
@@ -8055,15 +7544,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 7396
 7397
 7398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 7399
 7400
 7401
@@ -8164,15 +7646,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 7496
 7497
 7498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 7499
 7500
 7501
@@ -8273,15 +7748,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 7596
 7597
 7598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 7599
 7600
 7601
@@ -8382,15 +7850,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 7696
 7697
 7698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 7699
 7700
 7701
@@ -8491,15 +7952,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 7796
 7797
 7798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 7799
 7800
 7801
@@ -8600,15 +8054,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 7896
 7897
 7898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 7899
 7900
 7901
@@ -8709,15 +8156,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 7996
 7997
 7998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 7999
 8000
 8001
@@ -8818,15 +8258,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 8096
 8097
 8098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 8099
 8100
 8101
@@ -8927,15 +8360,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 8196
 8197
 8198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 8199
 8200
 8201
@@ -9036,15 +8462,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 8296
 8297
 8298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 8299
 8300
 8301
@@ -9145,15 +8564,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 8396
 8397
 8398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 8399
 8400
 8401
@@ -9254,15 +8666,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 8496
 8497
 8498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 8499
 8500
 8501
@@ -9363,15 +8768,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 8596
 8597
 8598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 8599
 8600
 8601
@@ -9472,15 +8870,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 8696
 8697
 8698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 8699
 8700
 8701
@@ -9581,15 +8972,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 8796
 8797
 8798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 8799
 8800
 8801
@@ -9690,15 +9074,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 8896
 8897
 8898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 8899
 8900
 8901
@@ -9799,15 +9176,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 8996
 8997
 8998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 8999
 9000
 9001
@@ -9908,15 +9278,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 9096
 9097
 9098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 9099
 9100
 9101
@@ -10017,15 +9380,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 9196
 9197
 9198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 9199
 9200
 9201
@@ -10126,15 +9482,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 9296
 9297
 9298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 9299
 9300
 9301
@@ -10235,15 +9584,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 9396
 9397
 9398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 9399
 9400
 9401
@@ -10344,15 +9686,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 9496
 9497
 9498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 9499
 9500
 9501
@@ -10453,15 +9788,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 9596
 9597
 9598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 9599
 9600
 9601
@@ -10562,15 +9890,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 9696
 9697
 9698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 9699
 9700
 9701
@@ -10671,15 +9992,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 9796
 9797
 9798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 9799
 9800
 9801
@@ -10780,15 +10094,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 9896
 9897
 9898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 9899
 9900
 9901
@@ -10889,15 +10196,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 9996
 9997
 9998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 9999
 10000
 10001
@@ -10998,15 +10298,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 10096
 10097
 10098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 10099
 10100
 10101
@@ -11107,15 +10400,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 10196
 10197
 10198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 10199
 10200
 10201
@@ -11216,15 +10502,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 10296
 10297
 10298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 10299
 10300
 10301
@@ -11325,15 +10604,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 10396
 10397
 10398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 10399
 10400
 10401
@@ -11434,15 +10706,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 10496
 10497
 10498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 10499
 10500
 10501
@@ -11543,15 +10808,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 10596
 10597
 10598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 10599
 10600
 10601
@@ -11652,15 +10910,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 10696
 10697
 10698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 10699
 10700
 10701
@@ -11761,15 +11012,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 10796
 10797
 10798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 10799
 10800
 10801
@@ -11870,15 +11114,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 10896
 10897
 10898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 10899
 10900
 10901
@@ -11979,15 +11216,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 10996
 10997
 10998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 10999
 11000
 11001
@@ -12088,15 +11318,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 11096
 11097
 11098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 11099
 11100
 11101
@@ -12197,15 +11420,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 11196
 11197
 11198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 11199
 11200
 11201
@@ -12306,15 +11522,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 11296
 11297
 11298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 11299
 11300
 11301
@@ -12415,15 +11624,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 11396
 11397
 11398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 11399
 11400
 11401
@@ -12524,15 +11726,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 11496
 11497
 11498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 11499
 11500
 11501
@@ -12633,15 +11828,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 11596
 11597
 11598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 11599
 11600
 11601
@@ -12742,15 +11930,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 11696
 11697
 11698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 11699
 11700
 11701
@@ -12851,15 +12032,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 11796
 11797
 11798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 11799
 11800
 11801
@@ -12960,15 +12134,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 11896
 11897
 11898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 11899
 11900
 11901
@@ -13069,15 +12236,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 11996
 11997
 11998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 11999
 12000
 12001
@@ -13178,15 +12338,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 12096
 12097
 12098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 12099
 12100
 12101
@@ -13287,15 +12440,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 12196
 12197
 12198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 12199
 12200
 12201
@@ -13396,15 +12542,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 12296
 12297
 12298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 12299
 12300
 12301
@@ -13505,15 +12644,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 12396
 12397
 12398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 12399
 12400
 12401
@@ -13614,15 +12746,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 12496
 12497
 12498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 12499
 12500
 12501
@@ -13723,15 +12848,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 12596
 12597
 12598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 12599
 12600
 12601
@@ -13832,15 +12950,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 12696
 12697
 12698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 12699
 12700
 12701
@@ -13941,15 +13052,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 12796
 12797
 12798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 12799
 12800
 12801
@@ -14050,15 +13154,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 12896
 12897
 12898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 12899
 12900
 12901
@@ -14159,15 +13256,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 12996
 12997
 12998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 12999
 13000
 13001
@@ -14268,15 +13358,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 13096
 13097
 13098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 13099
 13100
 13101
@@ -14377,15 +13460,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 13196
 13197
 13198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 13199
 13200
 13201
@@ -14486,15 +13562,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 13296
 13297
 13298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 13299
 13300
 13301
@@ -14595,15 +13664,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 13396
 13397
 13398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 13399
 13400
 13401
@@ -14704,15 +13766,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 13496
 13497
 13498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 13499
 13500
 13501
@@ -14813,15 +13868,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 13596
 13597
 13598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 13599
 13600
 13601
@@ -14922,15 +13970,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 13696
 13697
 13698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 13699
 13700
 13701
@@ -15031,15 +14072,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 13796
 13797
 13798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 13799
 13800
 13801
@@ -15140,15 +14174,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 13896
 13897
 13898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 13899
 13900
 13901
@@ -15249,15 +14276,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 13996
 13997
 13998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 13999
 14000
 14001
@@ -15358,15 +14378,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 14096
 14097
 14098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 14099
 14100
 14101
@@ -15467,15 +14480,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 14196
 14197
 14198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 14199
 14200
 14201
@@ -15576,15 +14582,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 14296
 14297
 14298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 14299
 14300
 14301
@@ -15685,15 +14684,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 14396
 14397
 14398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 14399
 14400
 14401
@@ -15794,15 +14786,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 14496
 14497
 14498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 14499
 14500
 14501
@@ -15903,15 +14888,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 14596
 14597
 14598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 14599
 14600
 14601
@@ -16012,15 +14990,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 14696
 14697
 14698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 14699
 14700
 14701
@@ -16121,15 +15092,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 14796
 14797
 14798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 14799
 14800
 14801
@@ -16230,15 +15194,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 14896
 14897
 14898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 14899
 14900
 14901
@@ -16339,15 +15296,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 14996
 14997
 14998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 14999
 15000
 15001
@@ -16448,15 +15398,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 15096
 15097
 15098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 15099
 15100
 15101
@@ -16557,15 +15500,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 15196
 15197
 15198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 15199
 15200
 15201
@@ -16666,15 +15602,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 15296
 15297
 15298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 15299
 15300
 15301
@@ -16775,15 +15704,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 15396
 15397
 15398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 15399
 15400
 15401
@@ -16884,15 +15806,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 15496
 15497
 15498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 15499
 15500
 15501
@@ -16993,15 +15908,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 15596
 15597
 15598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 15599
 15600
 15601
@@ -17102,15 +16010,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 15696
 15697
 15698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 15699
 15700
 15701
@@ -17211,15 +16112,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 15796
 15797
 15798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 15799
 15800
 15801
@@ -17320,15 +16214,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 15896
 15897
 15898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 15899
 15900
 15901
@@ -17429,15 +16316,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 15996
 15997
 15998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 15999
 16000
 16001
@@ -17538,15 +16418,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 16096
 16097
 16098
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 16099
 16100
 16101
@@ -17647,15 +16520,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 16196
 16197
 16198
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 16199
 16200
 16201
@@ -17756,15 +16622,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 16296
 16297
 16298
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 16299
 16300
 16301
@@ -17865,15 +16724,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 16396
 16397
 16398
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 16399
 16400
 16401
@@ -17974,15 +16826,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 16496
 16497
 16498
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 16499
 16500
 16501
@@ -18083,15 +16928,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 16596
 16597
 16598
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 16599
 16600
 16601
@@ -18192,15 +17030,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 16696
 16697
 16698
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 16699
 16700
 16701
@@ -18301,15 +17132,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 16796
 16797
 16798
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 16799
 16800
 16801
@@ -18410,15 +17234,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 16896
 16897
 16898
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 16899
 16900
 16901
@@ -18519,22 +17336,8 @@ Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.
 16996
 16997
 16998
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
 16999
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.1.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.2.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.3.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.4.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.5.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.6.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.7.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.8.csv
-Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++_all_compare/eval_table_iou_0.9.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_psnr.csv
+Saved: /home/ewhaglab/develop/SOGMP/output/sogmp++/eval_table_nmi.csv
