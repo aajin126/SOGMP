@@ -20,8 +20,6 @@
 #
 import time
 
-from time import time
-
 import torch
 import torch.nn as nn
 from torch.optim import Adam
