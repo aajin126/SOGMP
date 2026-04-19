@@ -25,6 +25,8 @@ import torch.nn as nn
 from torch.optim import Adam
 from tqdm import tqdm
 
+from PIL import Image
+
 # visualize:
 from tensorboardX import SummaryWriter
 from skimage.metrics import structural_similarity as ssim
