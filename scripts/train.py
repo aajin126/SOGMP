@@ -18,10 +18,14 @@
 
 # import pytorch modules
 #
+import matplotlib
+matplotlib.use("Agg") 
 import torch
 import torch.nn as nn
 from torch.optim import Adam
 from tqdm import tqdm
+import wandb
+
 
 # visualize:
 from tensorboardX import SummaryWriter
@@ -48,7 +52,7 @@ import os
 #
 model_dir = './model/model.pth'  # the path of model storage 
 NUM_ARGS = 3
-NUM_EPOCHS = 50 #100
+NUM_EPOCHS = 100
 BATCH_SIZE = 128 #512 #64
 LEARNING_RATE = "lr"
 BETAS = "betas"
@@ -165,6 +169,9 @@ def train(model, dataloader, dataset, device, optimizer, criterion, epoch, epoch
         distances_x, distances_y = input_gridMap.lidar_scan_xy(distances, angles, x_odom, y_odom, theta_odom)
         # discretize to binary maps:
         input_binary_maps = input_gridMap.discretize(distances_x, distances_y)
+        # occupancy map update:
+        input_gridMap.update(x_odom, y_odom, distances_x, distances_y, P_free, P_occ)
+        input_occ_grid_map = input_gridMap.to_prob_occ_map(TRESHOLD_P_OCC)
 
         # add channel dimension:
         input_binary_maps = input_binary_maps.unsqueeze(2)
@@ -173,7 +180,7 @@ def train(model, dataloader, dataset, device, optimizer, criterion, epoch, epoch
         # set all gradients to 0:
         optimizer.zero_grad()
         # feed the batch to the network:
-        prediction, kl_loss = model(input_binary_maps)
+        prediction, kl_loss = model(input_binary_maps, input_occ_grid_map)
         # calculate the total loss:
         ce_loss = criterion(prediction, mask_binary_maps[:,0]).div(batch_size)
         # beta-vae:
@@ -279,13 +286,16 @@ def validate(model, dataloader, dataset, device, criterion):
             distances_x, distances_y = input_gridMap.lidar_scan_xy(distances, angles, x_odom, y_odom, theta_odom)
             # discretize to binary maps:
             input_binary_maps = input_gridMap.discretize(distances_x, distances_y)
+            # occupancy map update:
+            input_gridMap.update(x_odom, y_odom, distances_x, distances_y, P_free, P_occ)
+            input_occ_grid_map = input_gridMap.to_prob_occ_map(TRESHOLD_P_OCC)
 
             # add channel dimension:
             input_binary_maps = input_binary_maps.unsqueeze(2)
             mask_binary_maps = mask_binary_maps.unsqueeze(2)
 
             # feed the batch to the network:
-            prediction, kl_loss= model(input_binary_maps)
+            prediction, kl_loss= model(input_binary_maps, input_occ_grid_map)
             # calculate the total loss:
             ce_loss = criterion(prediction, mask_binary_maps[:,0]).div(batch_size)
             # beta-vae:
@@ -335,6 +345,18 @@ def main(argv):
     pTrain = argv[1]
     pDev = argv[2]
 
+    wandb.init(
+        project="predOcc",
+        name=f"run_{os.path.basename(mdl_path)}",
+        config={
+            "epochs": NUM_EPOCHS,
+            "batch_size": BATCH_SIZE,
+            "latent_dim": NUM_LATENT_DIM,
+            "beta": BETA,
+            "resolution": RESOLUTION,
+        }
+    )
+
     # get the output directory name:
     odir = os.path.dirname(mdl_path)
 
@@ -359,7 +381,7 @@ def main(argv):
                                                  shuffle=True, drop_last=True, pin_memory=True)
 
     # instantiate a model:
-    model = VAEP(input_channels=NUM_INPUT_CHANNELS,
+    model = RVAEP(input_channels=NUM_INPUT_CHANNELS,
                   latent_dim=NUM_LATENT_DIM,
                   output_channels=NUM_OUTPUT_CHANNELS)
     # moves the model to device (cpu in our case so no change):
@@ -414,7 +436,15 @@ def main(argv):
         valid_epoch_loss, valid_kl_epoch_loss, valid_ce_epoch_loss = validate(
             model, dev_dataloader, dev_dataset, device, criterion
         )
-        
+        wandb.log({
+            "train/loss": train_epoch_loss,
+            "train/kl_loss": train_kl_epoch_loss,
+            "train/ce_loss": train_ce_epoch_loss,
+            "val/loss": valid_epoch_loss,
+            "val/kl_loss": valid_kl_epoch_loss,
+            "val/ce_loss": valid_ce_epoch_loss,
+            "lr": optimizer.param_groups[0]["lr"],
+        }, step=epoch)        
         # log the epoch loss
         writer.add_scalar('training loss',
                         train_epoch_loss,
@@ -455,6 +485,8 @@ def main(argv):
     else:
         state = {'model':model.state_dict(), 'optimizer':optimizer.state_dict(), 'epoch':epoch_num}
     torch.save(state, mdl_path)
+
+    wandb.finish()
 
     # exit gracefully
     #

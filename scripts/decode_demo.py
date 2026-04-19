@@ -18,6 +18,10 @@
 
 # import pytorch modules
 #
+import time
+
+from time import time
+
 import torch
 import torch.nn as nn
 from torch.optim import Adam
@@ -25,6 +29,9 @@ from tqdm import tqdm
 
 # visualize:
 from tensorboardX import SummaryWriter
+from skimage.metrics import structural_similarity as ssim
+from skimage.metrics import peak_signal_noise_ratio as psnr
+from skimage.metrics import normalized_mutual_information as nmi
 #from torch.utils.tensorboard import SummaryWriter
 import matplotlib.pyplot as plt
 import numpy as np
@@ -58,6 +65,7 @@ NUM_ARGS = 2
 IMG_SIZE = 64
 SPACE = " "        
 log_dir = '../model/model.pth'   
+IOU_THRESHOLDS = (0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9)  
 
 # Constants
 NUM_CLASSES = 1
@@ -73,6 +81,9 @@ MAP_X_LIMIT = [0, 6.4]      # Map limits on the x-axis
 MAP_Y_LIMIT = [-3.2, 3.2]   # Map limits on the y-axis
 RESOLUTION = 0.1        # Grid resolution in [m]'
 TRESHOLD_P_OCC = 0.8    # Occupancy threshold
+all_ssim_rows = []
+all_psnr_rows = []
+all_nmi_rows = []
 
 # for reproducibility, we seed the rng
 #
@@ -92,6 +103,135 @@ set_seed(SEED1)
 #
 # This method is the main function.
 #
+
+def save_prediction_overlay_gif(prediction_maps, gt_binary, output_path,
+                                frame_duration_ms=100, scale=8):
+    """Save a GIF of predicted maps with GT occupied cells highlighted in red."""
+    frames = []
+
+    for frame_idx in range(prediction_maps.shape[0]):
+        pred_map = prediction_maps[frame_idx, 0].detach().cpu().clamp(0, 1).numpy()
+        gt_map = gt_binary[frame_idx, 0].detach().cpu().numpy() > 0.5
+
+        pred_uint8 = (pred_map * 255).astype(np.uint8)
+        rgb_frame = np.stack([pred_uint8, pred_uint8, pred_uint8], axis=-1)
+        rgb_frame[gt_map] = np.array([255, 0, 0], dtype=np.uint8)
+
+        pil_frame = Image.fromarray(rgb_frame, mode="RGB")
+        if scale != 1:
+            pil_frame = pil_frame.resize(
+                (IMG_SIZE * scale, IMG_SIZE * scale),
+                Image.Resampling.NEAREST,
+            )
+        frames.append(pil_frame)
+
+    if frames:
+        frames[0].save(
+            output_path,
+            save_all=True,
+            append_images=frames[1:],
+            duration=frame_duration_ms,
+            loop=0,
+        )
+
+
+def save_iou_tables(all_rows_by_thr, output_dir):
+    for occ_thr, rows in all_rows_by_thr.items():
+        csv_path = os.path.join(output_dir, f"eval_table_iou_{occ_thr:.1f}.csv")
+        pd.DataFrame(rows).to_csv(csv_path, index=False)
+        print(f"Saved: {csv_path}")
+
+def save_ssim_table(all_ssim_rows, output_dir):
+    """Save SSIM metrics to CSV file."""
+    if all_ssim_rows:
+        csv_path = os.path.join(output_dir, "eval_table_ssim.csv")
+        pd.DataFrame(all_ssim_rows).to_csv(csv_path, index=False)
+        print(f"Saved: {csv_path}")
+
+def save_psnr_table(all_psnr_rows, output_dir):
+    """Save PSNR metrics to CSV file."""
+    if all_psnr_rows:
+        csv_path = os.path.join(output_dir, "eval_table_psnr.csv")
+        pd.DataFrame(all_psnr_rows).to_csv(csv_path, index=False)
+        print(f"Saved: {csv_path}")
+
+def save_nmi_table(all_nmi_rows, output_dir):
+    """Save NMI metrics to CSV file."""
+    if all_nmi_rows:
+        csv_path = os.path.join(output_dir, "eval_table_nmi.csv")
+        pd.DataFrame(all_nmi_rows).to_csv(csv_path, index=False)
+        print(f"Saved: {csv_path}")
+
+
+
+def compute_iou(pred, gt, occ_thr=0.3):
+    pred_occ = (pred > occ_thr)
+    gt_occ   = (gt > occ_thr)
+
+    inter = (pred_occ & gt_occ).sum().float()
+    union = (pred_occ | gt_occ).sum().float()
+
+    iou = inter / (union + 1e-6)
+
+    return iou
+
+
+def compute_ssim_metric(pred, gt):
+    """Compute SSIM between prediction and ground truth.
+    
+    Args:
+        pred: prediction tensor (C, H, W)
+        gt: ground truth tensor (C, H, W)
+    
+    Returns:
+        ssim score (float)
+    """
+    pred_np = pred.detach().cpu().numpy().astype(np.float32)
+    gt_np = gt.detach().cpu().numpy().astype(np.float32)
+    
+    # Compute SSIM (data_range should be 1.0 for normalized values)
+    score = ssim(pred_np, gt_np, data_range=1.0, channel_axis=0)
+    
+    return float(score)
+
+def compute_psnr_metric(pred, gt):
+    """Compute PSNR between prediction and ground truth.
+    
+    Args:
+        pred: prediction tensor (C, H, W)
+        gt: ground truth tensor (C, H, W)
+    
+    Returns:
+        psnr score (float)
+    """
+    pred_np = pred.detach().cpu().numpy().astype(np.float32)
+    gt_np = gt.detach().cpu().numpy().astype(np.float32)
+    
+    # Compute PSNR (data_range should be 1.0 for normalized values)
+    score = psnr(gt_np, pred_np, data_range=1.0)
+    
+    return float(score)
+
+
+def compute_nmi_metric(pred, gt):
+    """Compute NMI between prediction and ground truth.
+    
+    Args:
+        pred: prediction tensor (C, H, W)
+        gt: ground truth tensor (C, H, W)
+    
+    Returns:
+        nmi score (float)
+    """
+    pred_np = pred.detach().cpu().numpy().astype(np.float32)
+    gt_np = gt.detach().cpu().numpy().astype(np.float32)
+    
+    # Compute NMI
+    score = nmi(gt_np, pred_np)
+    
+    return float(score)
+
+
 def main(argv):
     # ensure we have the correct number of arguments:
     if(len(argv) != NUM_ARGS):
@@ -99,9 +239,10 @@ def main(argv):
         exit(-1)
 
     # define local variables:
-    mdl_path = argv[0]
-    fImg = argv[1]
-
+    output_dir = argv[0]
+    mdl_path = argv[1]
+    fImg = argv[2]
+    os.makedirs(output_dir, exist_ok=True)
     # set the device to use GPU if available:
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
@@ -115,7 +256,7 @@ def main(argv):
                                                    shuffle=False, drop_last=True) #, pin_memory=True)
 
     # instantiate a model:
-    model = VAEP(input_channels=NUM_INPUT_CHANNELS,
+    model = RVAEP(input_channels=NUM_INPUT_CHANNELS,
                       latent_dim=NUM_LATENT_DIM,
                       output_channels=NUM_OUTPUT_CHANNELS)
     # moves the model to device (cpu in our case so no change):
@@ -136,6 +277,8 @@ def main(argv):
 
     # for each batch in increments of batch size:
     counter = 0
+    all_rows_by_thr = {occ_thr: [] for occ_thr in IOU_THRESHOLDS}
+    csv_path = os.path.join("output", "sogmp", "eval_table.csv")
     # get the number of batches (ceiling of train_data/batch_size):
     num_batches = int(len(eval_dataset)/eval_dataloader.batch_size)
     with torch.no_grad():
@@ -173,6 +316,12 @@ def main(argv):
             mask_binary_maps = mask_binary_maps.unsqueeze(2)
             
             prediction_maps = torch.zeros(SEQ_LEN, 1, IMG_SIZE, IMG_SIZE).to(device)
+
+            # start timing
+            if device.type == "cuda":
+                torch.cuda.synchronize()
+            t0 = time.perf_counter()
+
             # multi-step prediction: 10 time steps:
             for j in range(SEQ_LEN):
                 # Create input grid maps: 
@@ -206,7 +355,7 @@ def main(argv):
                 input_binary_maps = input_binary_maps.unsqueeze(2)
 
                 # feed the batch to the network:
-                num_samples = 32 #1
+                num_samples = 1
                 inputs_samples = input_binary_maps.repeat(num_samples,1,1,1,1)
 
                 for t in range(T):  
@@ -218,6 +367,62 @@ def main(argv):
                 # mean and std:
                 pred_mean = torch.mean(predictions, dim=0, keepdim=True)
                 prediction_maps[j, 0] = pred_mean.squeeze()
+                
+            # end timing
+            if device.type == "cuda":
+                torch.cuda.synchronize()
+            t1 = time.perf_counter()
+            total_pred_time_ms = (t1 - t0) * 1000
+
+            ssim_row = {
+                "i": int(i),
+            }
+            for n in range(SEQ_LEN):
+                gt_map = mask_binary_maps[0, n]
+                pred_map = prediction_maps[n]
+                ssim_value = compute_ssim_metric(pred_map, gt_map)
+                ssim_row[f"n={n+1}"] = ssim_value
+            all_ssim_rows.append(ssim_row)
+            
+            psnr_row = {
+                "i": int(i),
+            }
+            for n in range(SEQ_LEN):
+                gt_map = mask_binary_maps[0, n]
+                pred_map = prediction_maps[n]
+                psnr_value = compute_psnr_metric(pred_map, gt_map)
+                psnr_row[f"n={n+1}"] = psnr_value
+            all_psnr_rows.append(psnr_row)
+
+            nmi_row = {
+                "i": int(i),
+            }
+            for n in range(SEQ_LEN):
+                gt_map = mask_binary_maps[0, n]
+                pred_map = prediction_maps[n]
+                nmi_value = compute_nmi_metric(pred_map, gt_map)
+                nmi_row[f"n={n+1}"] = nmi_value
+            all_nmi_rows.append(nmi_row)
+
+            for occ_thr in IOU_THRESHOLDS:
+                row = {
+                    "i": int(i),
+                    "Inference_time": float(total_pred_time_ms),
+                    "occ_thr": float(occ_thr),
+                }
+                for n in range(SEQ_LEN):
+                    gt_map = mask_binary_maps[0, n]
+                    pred_map = prediction_maps[n]
+                    iou_value = float(compute_iou(pred_map, gt_map, occ_thr=occ_thr).item())
+                    row[f"n={n+1}"] = iou_value
+                all_rows_by_thr[occ_thr].append(row)
+
+            if (i + 1) % 100 == 0:
+                save_iou_tables(all_rows_by_thr, output_dir)
+                save_ssim_table(all_ssim_rows, output_dir)
+                save_psnr_table(all_psnr_rows, output_dir)
+                save_nmi_table(all_nmi_rows, output_dir)
+
 
             # display input occupancy map:
             fig = plt.figure(figsize=(8, 1))
@@ -233,8 +438,9 @@ def main(argv):
                 fontsize = 8
                 input_title = "n=" + str(m+1)
                 a.set_title(input_title, fontdict={'fontsize': fontsize})
-            input_img_name = "./output/mask" + str(i)+ ".jpg"
-            plt.savefig(input_img_name)
+            input_img_name = os.path.join(output_dir, "mask" + str(i) + ".jpg")
+            plt.savefig(input_img_name, dpi=500)
+            plt.close(fig)
 
             fig = plt.figure(figsize=(8, 1))
             for m in range(SEQ_LEN):   
@@ -248,12 +454,20 @@ def main(argv):
                 plt.yticks([])
                 input_title = "n=" + str(m+1)
                 a.set_title(input_title, fontdict={'fontsize': fontsize})
-            input_img_name = "./output/pred" + str(i)+ ".jpg"
-            plt.savefig(input_img_name)
-            plt.show()
+            input_img_name = os.path.join(output_dir, "pred" + str(i) + ".jpg")
+            plt.savefig(input_img_name, dpi=500)
+            #plt.show()
+            plt.close(fig)
+
+            overlay_gif_name = os.path.join(output_dir, "pred_gif" + str(i) + ".gif")
+            save_prediction_overlay_gif(prediction_maps, mask_binary_maps[0], overlay_gif_name)
 
             print(i)
-        
+
+    save_iou_tables(all_rows_by_thr, output_dir)
+    save_ssim_table(all_ssim_rows, output_dir)
+    save_psnr_table(all_psnr_rows, output_dir)
+    save_nmi_table(all_nmi_rows, output_dir)        
     
     # exit gracefully
     #
