@@ -42,6 +42,7 @@ import matplotlib
 from torchvision.utils import make_grid
 #from utils import save_reconstructed_images, image_to_vid, save_loss_plot
 matplotlib.style.use('ggplot')
+import pandas as pd
 
 # import modules
 #
@@ -417,50 +418,51 @@ def main(argv):
                     row[f"n={n+1}"] = iou_value
                 all_rows_by_thr[occ_thr].append(row)
 
-            if (i + 1) % 100 == 0:
+            if (i + 1) % 1000 == 0:
                 save_iou_tables(all_rows_by_thr, output_dir)
                 save_ssim_table(all_ssim_rows, output_dir)
                 save_psnr_table(all_psnr_rows, output_dir)
                 save_nmi_table(all_nmi_rows, output_dir)
 
+            if i < 500:
 
-            # display input occupancy map:
-            fig = plt.figure(figsize=(8, 1))
-            for m in range(SEQ_LEN):   
-                # display the mask of occupancy grids:
-                a = fig.add_subplot(1,10,m+1)
-                mask = mask_binary_maps[0, m]
-                input_grid = make_grid(mask.detach().cpu())
-                input_image = input_grid.permute(1, 2, 0)
-                plt.imshow(input_image)
-                plt.xticks([])
-                plt.yticks([])
-                fontsize = 8
-                input_title = "n=" + str(m+1)
-                a.set_title(input_title, fontdict={'fontsize': fontsize})
-            input_img_name = os.path.join(output_dir, "mask" + str(i) + ".jpg")
-            plt.savefig(input_img_name, dpi=500)
-            plt.close(fig)
+                # display input occupancy map:
+                fig = plt.figure(figsize=(8, 1))
+                for m in range(SEQ_LEN):   
+                    # display the mask of occupancy grids:
+                    a = fig.add_subplot(1,10,m+1)
+                    mask = mask_binary_maps[0, m]
+                    input_grid = make_grid(mask.detach().cpu())
+                    input_image = input_grid.permute(1, 2, 0)
+                    plt.imshow(input_image)
+                    plt.xticks([])
+                    plt.yticks([])
+                    fontsize = 8
+                    input_title = "n=" + str(m+1)
+                    a.set_title(input_title, fontdict={'fontsize': fontsize})
+                input_img_name = os.path.join(output_dir, "mask" + str(i) + ".jpg")
+                plt.savefig(input_img_name, dpi=500)
+                plt.close(fig)
 
-            fig = plt.figure(figsize=(8, 1))
-            for m in range(SEQ_LEN):   
-                # display the mask of occupancy grids:
-                a = fig.add_subplot(1,10,m+1)
-                pred = prediction_maps[m]
-                input_grid = make_grid(pred.detach().cpu())
-                input_image = input_grid.permute(1, 2, 0)
-                plt.imshow(input_image)
-                plt.xticks([])
-                plt.yticks([])
-                input_title = "n=" + str(m+1)
-                a.set_title(input_title, fontdict={'fontsize': fontsize})
-            input_img_name = os.path.join(output_dir, "pred" + str(i) + ".jpg")
-            plt.savefig(input_img_name, dpi=500)
-            #plt.show()
-            plt.close(fig)
+                fig = plt.figure(figsize=(8, 1))
+                for m in range(SEQ_LEN):   
+                    # display the mask of occupancy grids:
+                    a = fig.add_subplot(1,10,m+1)
+                    pred = prediction_maps[m]
+                    input_grid = make_grid(pred.detach().cpu())
+                    input_image = input_grid.permute(1, 2, 0)
+                    plt.imshow(input_image)
+                    plt.xticks([])
+                    plt.yticks([])
+                    input_title = "n=" + str(m+1)
+                    a.set_title(input_title, fontdict={'fontsize': fontsize})
+                input_img_name = os.path.join(output_dir, "pred" + str(i) + ".jpg")
+                plt.savefig(input_img_name, dpi=500)
+                #plt.show()
+                plt.close(fig)
 
-            overlay_gif_name = os.path.join(output_dir, "pred_gif" + str(i) + ".gif")
-            save_prediction_overlay_gif(prediction_maps, mask_binary_maps[0], overlay_gif_name)
+                overlay_gif_name = os.path.join(output_dir, "pred_gif" + str(i) + ".gif")
+                save_prediction_overlay_gif(prediction_maps, mask_binary_maps[0], overlay_gif_name)
 
             print(i)
 

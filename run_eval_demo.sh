@@ -39,7 +39,7 @@ DL_OUT="$DL_EXP/output";
 #DL_TRAIN_ODIR="$DL_OUT/00_train";
 DL_TRAIN_ODIR="$DL_EXP/model/sogmp";
 DL_MDL_PATH="$DL_TRAIN_ODIR/model.pth";
-DL_DECODE_ODIR="$DL_OUT/sogmp";
+DL_DECODE_ODIR="$DL_OUT/scope";
 
 # evaluate each data set that was specified
 #
