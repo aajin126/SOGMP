@@ -1,7 +1,6 @@
 # folder
 data/
 runs/
-model/
 output/
 third_party/
 .vscode/
@@ -17,4 +16,3 @@ scripts/__pycache__/
 wandb/
 
 #bash files
-*.sh
