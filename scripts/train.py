@@ -381,7 +381,7 @@ def main(argv):
                                                  shuffle=True, drop_last=True, pin_memory=True)
 
     # instantiate a model:
-    model = so_scope(input_channels=NUM_INPUT_CHANNELS,
+    model = RVAEP(input_channels=NUM_INPUT_CHANNELS,
                   latent_dim=NUM_LATENT_DIM,
                   output_channels=NUM_OUTPUT_CHANNELS)
     # moves the model to device (cpu in our case so no change):
